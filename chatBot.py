@@ -1,7 +1,6 @@
 
 
 def chatbot_response(user_input):
-    # Convert input to lowercase for better matching
     user_input = user_input.lower()
 
     if "hello" in user_input or "hi" in user_input:
@@ -31,4 +30,5 @@ def run_chatbot():
             break
 
 if __name__ == "__main__":
+
     run_chatbot()
